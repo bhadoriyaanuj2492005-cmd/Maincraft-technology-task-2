@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Maincraft Technology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2>Maincraft Technology</h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="hero">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you.</p>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="services">
+        <h2>Send Us a Message</h2>
+
+        <div class="service-card">
+
+            <form name="contactForm"
+                  onsubmit="return validateForm()">
+
+                <input type="text"
+                       name="name"
+                       placeholder="Enter your name">
+
+                <br><br>
+
+                <input type="email"
+                       name="email"
+                       placeholder="Enter your email">
+
+                <br><br>
+
+                <textarea name="message"
+                          placeholder="Enter your message"
+                          rows="5"></textarea>
+
+                <br><br>
+
+                <button type="submit" class="btn">
+                    Send
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Maincraft Technology</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
